@@ -1,0 +1,50 @@
+SWASTHYASAATHI - FRESH INSTALL WITH .env INCLUDED
+
+PRIVATE ZIP: This archive contains API keys/settings in .env.
+Transfer it privately by USB. Do not upload it publicly or send it to others.
+
+INCLUDED
+- Latest backend and frontend source, including contextual Doctor Visits.
+- Package files, README, .env.example and this laptop's unchanged .env.
+
+NOT INCLUDED
+- node_modules, build output, old ZIPs, demo videos or pitch documents.
+- backend\.private and old encryption-key files.
+- backend\.data and local MongoDB data.
+- backend\.models and downloaded speech-model files.
+
+ON THE OTHER LAPTOP
+1. Stop the old app with Ctrl+C in its terminal.
+2. Keep the old project as a backup; do not delete it.
+3. Copy SwasthyaSaathi-fresh-with-env.zip using a USB drive.
+4. Extract into a NEW EMPTY folder, not the old project folder.
+5. Do NOT copy old .private, .data, .models or node_modules into it.
+6. Open the extracted folder containing package.json, backend and frontend.
+
+IMPORTANT DATABASE SETTING
+The included .env already specifies a MongoDB connection. Excluding local
+data files does NOT reset the database selected by those settings.
+For an empty database too, select a NEW database in the copied .env BEFORE
+starting the app. Change the database-name part of MONGODB_URI; use
+MONGODB_DB_NAME only if the URI does not already contain a database name.
+Do not delete or reset the original database.
+Without the old encryption key, old doctor recordings cannot be opened.
+
+START THE FRESH COPY
+Use Node.js 24 (recommended). npm comes with Node.js.
+Open PowerShell or the VS Code terminal inside the new project folder.
+Run one command at a time and stop if a command fails:
+
+    npm run setup
+    npm run build
+    npm run dev
+
+Open http://localhost:3000.
+The .env is already included; do not replace it with the empty example.
+Keep the terminal open while using the app.
+
+Downloads need internet. Whisper downloads about 1.1 GB on first start.
+Local MongoDB, if used, may download its binary (about 100 MB).
+Wait until the voice model is ready before testing speech.
+New runtime folders and a new private key are created as needed.
+The source project's settings, files and database have not been changed.

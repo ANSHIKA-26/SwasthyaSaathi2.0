@@ -1,0 +1,36 @@
+{
+  "name": "swasthya-saathi-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SwasthyaSaathi API server: Node.js + Express + MongoDB",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db": "node scripts/local-mongo.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "7.0.14"
+    }
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "mongoose": "^9.12.3",
+    "swasthya-saathi": "file:..",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0"
+  }
+}

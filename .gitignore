@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Secrets: never upload real keys
+.env
+.env.*
+!.env.example
+
+# Local MongoDB data (created by "npm run dev")
+backend/.data/
+
+# Voice-to-text model, downloaded by itself on the first start (about 1.1 GB)
+backend/.models/
+
+# Local encryption key for private doctor visit recordings
+backend/.private/
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
